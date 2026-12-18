@@ -1,0 +1,44 @@
+{
+  "uid": "RECORD360Integration_webhooks",
+  "type": "webhooks",
+  "config": {
+    "settings": {
+      "targetUrl": "https://hubspot-record360-backend.onrender.com/webhooks/trailers",
+      "maxConcurrentRequests": 15
+    },
+    "subscriptions": {
+      "crmObjects": [
+        {
+          "subscriptionType": "object.creation",
+          "objectType": "p51546731_trailers",
+          "active": true
+        },
+
+        {
+          "subscriptionType": "object.propertyChange",
+          "objectType": "p51546731_trailers",
+          "propertyName": "resend_sms_link",
+          "active": true
+        },
+         {
+          "subscriptionType": "object.propertyChange",
+          "objectType": "p51546731_trailers",
+          "propertyName": "associated_contacts",
+          "active": true
+        },
+        {
+          "subscriptionType": "object.propertyChange",
+          "objectType": "p51546731_trailers",
+          "propertyName": "reefer_hours",
+          "active": true
+        },
+          {
+          "subscriptionType": "object.propertyChange",
+          "objectType": "p51546731_trailers",
+          "propertyName": "send_to_webhook",
+          "active": true
+        }
+      ]
+    }
+  }
+}
